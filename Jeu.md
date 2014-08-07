@@ -8,12 +8,60 @@ Entité complète
 
 - Nom (name)  
   string (100 ou moins ?)
+- URI / Slug (slug)  
+  string (taille identique à Nom)
 - Type (type)  
-  ManyToOne (ou ManyToMany ?) avec une classe Type
-- ...
+  ManyToOne avec une classe Type
+- Catégorie (category)
+  ManyToOne/Many ? avec une classe Catégorie
+- Plate-forme (platform)
+  ManyToMany avec une classe Platform
+- Technologie (technology ?)
+  ManyToMany avec une classe Technology
+
+Type
+----
+
+- Nom (name)  
+  Valeurs pré-existantes : 
+    - Jeu libre (open-source)
+    - Jeu amateur *(un mec, une petite équipe dans son garage)*
+    - Jeu indépendant (si le projet a évolué vers de l'indé, on va pas le jeter quand même :O)
+
+Catégorie
+---------
+
+- Nom (name)  
+  Valeurs pré-existantes : 
+    - Action
+    - Aventure
+    - ... À compléter ...
+
+Platform
+--------
+À voir : versions des OS à part, ignorées ?
+
+- Nom (name)
+  string (20)
+  Valeurs pré-existantes : 
+    - Windows
+    - Linux (détailler les distrib' ?)
+    - OSX
+
+Technology
+----------
+Point intéressant : Création d'une page wiki par technologie éditable par les utilisateurs du site (les membres).
+
+- Nom (name)  
+  string (50 ?)  
+  Valeurs pré-existantes : aucune, seront crée avec les projets
+- Description courte (description)  
+  string (100 ?)
+- Contenu de la page (contentDescription ?)  
+  texte (Markdown)
 
 Questionnement 
 --------------
 
-Que faire des jeux "importants" non présents sur le site ?
+Que faire des jeux "importants" non présents sur le site ?  
 Rétro-compatibilité importante ?
