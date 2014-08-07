@@ -1,6 +1,6 @@
 User
 ====
-Représente un utlisateur incscrit.
+Représente un utlisateur inscrit.
 
 - Nom d'utilisateur ($username) : type String (255)
 - Mot de passe ($password) : type String (255)
