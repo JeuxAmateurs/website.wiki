@@ -18,6 +18,8 @@ Entité complète
   ManyToMany avec une classe Platform
 - Technologie (technology ?)
   ManyToMany avec une classe Technology
+- Version (version)  
+  OneToMany avec une classe Version
 
 Type
 ----
@@ -60,7 +62,22 @@ Point intéressant : Création d'une page wiki par technologie éditable par les
 - Contenu de la page (contentDescription ?)  
   texte (Markdown)
 
-Questionnement 
+Log
+---
+Un log est lié à un version d'un jeu et en précise une amélioration.
+
+- Description (description) : type String (255)
+
+Version
+-------
+Indique la version d'un jeu. Permet le versionnement du jeu, des médias et des news associées.
+
+- Version (number)  
+  String (15)
+- Log (logs)  
+  OneToMany avec Log
+
+Questionnement
 --------------
 
 Que faire des jeux "importants" non présents sur le site ?  
