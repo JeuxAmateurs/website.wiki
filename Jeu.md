@@ -9,17 +9,28 @@ Entité complète
 - Nom (name)  
   string (100 ou moins ?)
 - URI / Slug (slug)  
-  string (taille identique à Nom)
+  string (taille légèrement supérieure à Nom)
+- Courte description (description)
+  string (255)
+- Historique (bio ou autre ?)
+  text (Markdown)
 - Type (type)  
   ManyToOne avec une classe Type
-- Catégorie (category)
+- Catégorie (category)  
   ManyToOne/Many ? avec une classe Catégorie
-- Plate-forme (platform)
+- Plate-forme (platform)  
   ManyToMany avec une classe Platform
-- Technologie (technology ?)
+- Technologie (technology ?)  
   ManyToMany avec une classe Technology
 - Version (version)  
   OneToMany avec une classe Version
+- Date de sortie (releaseDate)
+  Date (DateTime trop précis et inutile). Peut être nulle.
+- Date de création de la fiche (createdAt)
+  DateTime
+- Date de mise à jour de la fiche (updateAt)
+  DateTime
+
 
 Type
 ----
