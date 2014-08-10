@@ -32,7 +32,7 @@ Entité complète
   DateTime
 
 
-Catégorie (classe figée)
+Catégorie
 ---------
 
 - Nom (name)  
@@ -42,6 +42,8 @@ Catégorie (classe figée)
     - Jeu indépendant (si le projet a évolué vers de l'indé, on va pas le jeter quand même :O)
 - Jeux (games)  
   OneToMany avec Jeu
+
+Données figées (ou ajout en dur sur suggestion).
 
 Genre
 -----
@@ -96,7 +98,7 @@ String (20)
 Description (description)
 String (255)
 
-Possibilité de proposition d'ajout ?
+Données figées. Possibilité de proposition d'ajout ?
 Sous forme de tag à cliquer (gris = non ajouté, couleur = ajouté).
 
 Plate-forme
@@ -115,6 +117,8 @@ Plate-forme
     - iOS
     - Windows Phone
 
+Données figées. Possibilité d'ajout ?
+
 Technology
 ----------
 Point intéressant : Création d'une page wiki par technologie éditable par les utilisateurs du site (les membres).
@@ -126,6 +130,9 @@ Point intéressant : Création d'une page wiki par technologie éditable par les
   string (100 ?)
 - Contenu de la page (body)  
   texte (Markdown)
+
+Données dynamiques. Sélection via une suggestion d'éléments existants (type intérêts Facebook). Création si aucun élément ne correspond.  
+Le contenu est géré par les utilisateurs.
 
 Log
 ---
