@@ -11,3 +11,23 @@ Représente un utilisateur inscrit.
 - Biographie (bio) : type String (1000)
 - Pseudo Twitter (twitter) : type String (255)
 - Pseudo Github (github) : type String (255)
+
+Compétences (skills)
+--------------------
+
+Un utilisateur peut avoir plusieurs compétences parmi les éléments de la liste suivante : 
+
+- 2D Art
+- 3D Art
+- Animation
+- Sound Design
+- Game Design
+- Front-End Development
+- Back-End Development
+- Programming
+- Story and Narrative
+- Web Design
+- UI/UX Design
+- Mobile Development
+- Console Development
+- Slacker
